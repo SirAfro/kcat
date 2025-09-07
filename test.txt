@@ -1,0 +1,8 @@
+Hello World
+
+do the command python3 kcat.py [file name] 
+
+figure out how to accept command line arguments
+figure out how to open a file that was passed in through the command line arguments
+figure out how to read the file that was opened
+log the contents to the screen
